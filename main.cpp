@@ -1,5 +1,3 @@
-// gałąź 02 ( == mnozenie) <- master
-
 #include <iostream>
 
 int main() {
